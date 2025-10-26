@@ -1,7 +1,6 @@
 The final project for this course has several steps that you must complete. The high-level step list given below will help you with an overview of the complete project. The project is divided into smaller labs with detailed instructions for each step. You must complete all labs to complete the project successfully.
 
 Project breakdown
-<img width="5233" height="3061" alt="v2 capstone-dealership-architecture" src="https://github.com/user-attachments/assets/4472fad5-a435-4f76-98ec-5480b34a1713" />
 
 Fork the GitHub repo containing the project template. The main web application is a predefined Django application. You will need to add some new features, and then build and run your project implementation.
 
@@ -57,3 +56,5 @@ The "Sentiment Analyzer Service" is deployed on IBM Cloud Code Engine, it provid
 
 /analyze/:text - To analyze the sentiment of the text passed. It returns positive, negative or neutral.
 The "Dealerships Website" consumes the "Sentiment Analyzer Service" to analyze the sentiments of the reviews through the Django Proxy contained within the Django application.
+
+<img  alt="v2 capstone-dealership-architecture" src="https://github.com/user-attachments/assets/4472fad5-a435-4f76-98ec-5480b34a1713" />
